@@ -1,6 +1,6 @@
 # invoice-review-agent
 
-**Ein Agent für Rechnungsprüfung (3-Way-Match).
+**Ein Agent für Rechnungsprüfung (3-Way-Match).**
 
 > **Ergebnis auf 200 ungesehenen Testrechnungen:** Die beste Stufe (LLM liest, Regelwerk entscheidet, Policy kontrolliert) senkt die Fehlerkosten laut Kostenmatrix gegenüber vollständig manueller Prüfung von **491 € auf 79 € pro 100 Rechnungen** (bei realistischen 5 % fehlerhaften Rechnungen). **77,5 %** der Rechnungen laufen ohne Menschen durch, bei **0 unsicheren Freigaben**, auch bei 12 gezielten Angriffen. Ein frei entscheidender LLM-Agent ist messbar teurer (+135 € pro 100). Neunmal wollte er eine Rechnung mit Rechenfehler bezahlen, neunmal hat die Policy-Middleware das verhindert.
 
