@@ -14,7 +14,7 @@ Eingangsrechnungen werden gegen Bestellung, Wareneingang und Stammdaten geprüft
 ## Alternativen
 
 - **Allgemeiner Chat-Assistent über Dokumente:** Es gibt keine eindeutig richtige Antwort, deshalb ist nur ein LLM-Judge möglich. Das hat Projekt 1 schon abgedeckt.
-- **Modernisierung von Legacy-Code (COBOL, Java):** passt zu IBM Z und zu Capgeminis Value Pool 1, aber die Korrektheit lässt sich in drei Tagen nicht belastbar messen.
+- **Modernisierung von Legacy-Code (COBOL, Java):** Die Korrektheit lässt sich in drei Tagen nicht belastbar messen.
 - **Bestellanforderungen oder Reisekosten:** ähnlich, aber mit weniger klaren Betrugsmustern (IBAN-Wechsel, Doppelrechnung, Aufteilen unter die Grenze).
 
 ## Konsequenzen
